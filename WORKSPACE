@@ -19,10 +19,10 @@ http_archive(
 
 http_archive(
     name = "com_github_google_benchmark",
-    sha256 = "2a778d821997df7d8646c9c59b8edb9a573a6e04c534c01892a40aa524a7b68c",
-    strip_prefix = "benchmark-bf585a2789e30585b4e3ce6baf11ef2750b54677",
+    sha256 = "07f69b070cf0223ff556c8dc5c19c133a3235c7b914cfc9df8dbcb06c9cdbbe8",
+    strip_prefix = "benchmark-44fe2bc08fd94dc07c531b8aa8c839e49f1314fc",
     urls = [
-        "https://github.com/google/benchmark/archive/bf585a2789e30585b4e3ce6baf11ef2750b54677.zip",
+        "https://github.com/google/benchmark/archive/44fe2bc08fd94dc07c531b8aa8c839e49f1314fc.zip",
     ],
 )
 
